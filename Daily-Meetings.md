@@ -10,3 +10,7 @@ https://vimeo.com/693510203/931083240d
 https://vimeo.com/693509404/b92cb6c42e
 ## Demo Sprint 2 - 29/03/2022
 https://vimeo.com/693569895/529c247128
+## Daily del 30/03/2022
+https://vimeo.com/694546333/6d9707113c
+## Daily del 31/03/2022
+https://vimeo.com/694547115/5edbb8e256
