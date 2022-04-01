@@ -14,3 +14,5 @@ https://vimeo.com/693569895/529c247128
 https://vimeo.com/694546333/6d9707113c
 ## Daily del 31/03/2022
 https://vimeo.com/694547115/5edbb8e256
+## Daily del 01/04/2022
+https://vimeo.com/694991235/588f6c4c2b
