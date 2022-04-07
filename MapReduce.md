@@ -14,3 +14,6 @@ https://youtu.be/PAAwR4eRuBY
 ## MapReduce with Python
 ### Learn how MapReduce deal with BIG data using the MRjob Python library
 https://medium.com/geekculture/mapreduce-with-python-5d12a772d5b3
+
+### Introducción a MapReduce
+https://towardsdatascience.com/a-beginners-introduction-into-mapreduce-2c912bb5e6ac
