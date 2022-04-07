@@ -1,1 +1,0 @@
-https://towardsdatascience.com/a-beginners-introduction-into-mapreduce-2c912bb5e6ac
