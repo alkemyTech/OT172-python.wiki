@@ -1,3 +1,6 @@
+# A Beginners Introduction into MapReduce
+https://towardsdatascience.com/a-beginners-introduction-into-mapreduce-2c912bb5e6ac
+
 ## MapReduce en Python
 [https://youtu.be/hUes6y2b--0](https://youtu.be/hUes6y2b--0)
 
