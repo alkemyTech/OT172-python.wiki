@@ -10,11 +10,16 @@
 * Apache Hadoop from 3.0.x to 3.2.x now supports only Java 8
 * Apache Hadoop from 2.7.x to 2.10.x support both Java 7 and 8
 
-ruta en .env -> "dataset_path" : "/bigdata/dataset/"
-/bigdata/dataset/ -> .xml
+## Archivo .env  
+* "dataset_path" = "/bigdata/dataset/"
 
-un .py para cada funcionalidad
+## rutas de archivos
+* /bigdata/dataset/ -> todos los .xml que se usaran
 
-modularizar funcion chunk -> usar la misma
+
+
+* un .py para cada funcionalidad
+
+* modularizar funcion chunk -> usar la misma para cada .py
 
 
