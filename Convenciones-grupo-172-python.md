@@ -13,10 +13,10 @@
 ## Archivo .env  
 * "dataset_path" = "/bigdata/dataset/"
 
-## rutas de archivos
+## Rutas de archivos
 * /bigdata/dataset/ -> todos los .xml que se usaran
 
-
+## Ademas
 
 * un .py para cada funcionalidad
 
