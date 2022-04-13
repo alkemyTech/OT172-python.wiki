@@ -12,29 +12,29 @@
 
 ## Estructura
 /Bigdata  
-|-- /dataGroupA  
+|--/dataGroupA  
 |   | .py  
 |   | .py  
 |   | .py  
 |  
-|-- /dataGroupB  
+|--/dataGroupB  
 |   | .py  
 |   | .py  
 |   | .py  
 |   |   
-|-- /dataGroupC  
+|--/dataGroupC  
 |   ...  
 |  
-|-- /lib  
+|--/lib  
 |   |  __init__.py  
 |   |  la_funcion_chunk.py  
 |  
-|-- /dataset  
+|--/dataset  
 |   | .xml  
 |   | .xml  
 |   | ...  
 |  
-|-- /files  
+|--/files  
 |   | to10tagA.txt   
 |   | cantidadPalabrasC.txt   
 |   | puntajePromedioH.txt  
