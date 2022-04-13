@@ -11,34 +11,34 @@
 * Apache Hadoop from 2.7.x to 2.10.x support both Java 7 and 8
 
 ## Estructura
-/Bigdata
-|-- /dataGroupA
-|   | .py
-|   | .py
-|   | .py
-|
-|-- /dataGroupB
-|   | .py
-|   | .py
-|   | .py
-|   | 
-|-- /dataGroupC
-|   ...
-|
-|-- /lib
-|   |  __init__.py
-|   |  la_funcion_chunk.py
-|
-|-- /dataset
-|   | .xml
-|   | .xml
-|   | ...
-|
-|-- /files
-|   | to10tagA.txt 
-|   | cantidadPalabrasC.txt 
-|   | puntajePromedioH.txt
-|   | ...
+/Bigdata  
+|-- /dataGroupA  
+|   | .py  
+|   | .py  
+|   | .py  
+|  
+|-- /dataGroupB  
+|   | .py  
+|   | .py  
+|   | .py  
+|   |   
+|-- /dataGroupC  
+|   ...  
+|  
+|-- /lib  
+|   |  __init__.py  
+|   |  la_funcion_chunk.py  
+|  
+|-- /dataset  
+|   | .xml  
+|   | .xml  
+|   | ...  
+|  
+|-- /files  
+|   | to10tagA.txt   
+|   | cantidadPalabrasC.txt   
+|   | puntajePromedioH.txt  
+|   | ...  
 
 
 ## Archivo .env  
